@@ -1,0 +1,27 @@
+<%- include('./partials/header') %>
+<%- include('./partials/nav') %>
+
+<main>
+
+<h1>All Recipes</h1>
+
+<a href="/create-recipe">+ Add New Recipe</a>
+
+<ul class="recipe-list">
+
+<% recipes.forEach(recipe => { %>
+
+    <li class="recipe-item">
+        <h3><%= recipe.name %></h3>
+        <p><%= recipe.description %></p>
+        <a href="/edit-recipe/<%= recipe._id %>">Edit</a>
+        <a href="/delete-recipe/<%= recipe._id %>">Delete</a>
+    </li>
+
+<% }) %>
+
+</ul>
+
+</main>
+
+<%- include('./partials/footer') %>

@@ -1,0 +1,19 @@
+<%- include('./partials/header') %>
+<%- include('./partials/nav') %>
+
+<main>
+
+<h1>Delete Recipe</h1>
+
+<p>Are you sure you want to delete <strong><%= recipe.name %></strong>? This action cannot be undone.</p>
+
+<form action="/delete-recipe/<%= recipe._id %>" method="POST" class="submit-form">
+
+    <button type="submit">Yes, Delete Recipe</button>
+    <a href="/recipes-list">Cancel</a>
+
+</form>
+
+</main>
+
+<%- include('./partials/footer') %>
