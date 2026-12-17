@@ -4,7 +4,8 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-   "test": "jest --runInBand"
+    "test": "jest --runInBand",
+    "prepare": "husky"
   },
   "keywords": [],
   "author": "",
@@ -25,6 +26,9 @@
     "bcrypt@6.0.0": true
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7",
     "jest": "^30.5.2"
   }
 }
